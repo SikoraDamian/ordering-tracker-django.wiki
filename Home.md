@@ -21,6 +21,7 @@
     * Q_Status (S)
     * Cad_share
 
+![models chart](https://github.com/SikoraDamian/ordering-tracker-django/tree/day001)
 
 # User - login
 
