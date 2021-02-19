@@ -22,8 +22,3 @@
     * Cad_share
 
 ![models chart](https://raw.githubusercontent.com/SikoraDamian/ordering-tracker-django/day001/models.PNG)
-
-# User - login
-
-
-# Deployment
